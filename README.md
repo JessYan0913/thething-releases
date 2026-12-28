@@ -6,13 +6,13 @@
 
 > 🌐 **完整落地页**：[thething-releases.vercel.app](https://thething-releases.vercel.app) — 产品介绍、下载与私有化部署咨询
 
-## ⬇️ 下载最新版 v0.18.6
+## ⬇️ 下载最新版 v0.18.7
 
 | 平台 | 下载 |
 | --- | --- |
-| macOS Apple Silicon（M 系列） | [TheThing-0.18.6-arm64.dmg](https://github.com/JessYan0913/thething-releases/releases/download/v0.18.6/TheThing-0.18.6-arm64.dmg) |
-| macOS Intel | [TheThing-0.18.6.dmg](https://github.com/JessYan0913/thething-releases/releases/download/v0.18.6/TheThing-0.18.6.dmg) |
-| Windows x64 | [TheThing-0.18.6-win-x64.exe](https://github.com/JessYan0913/thething-releases/releases/download/v0.18.6/TheThing-0.18.6-win-x64.exe) |
+| macOS Apple Silicon（M 系列） | [TheThing-0.18.7-arm64.dmg](https://github.com/JessYan0913/thething-releases/releases/download/v0.18.7/TheThing-0.18.7-arm64.dmg) |
+| macOS Intel | [TheThing-0.18.7.dmg](https://github.com/JessYan0913/thething-releases/releases/download/v0.18.7/TheThing-0.18.7.dmg) |
+| Windows x64 | [TheThing-0.18.7-win-x64.exe](https://github.com/JessYan0913/thething-releases/releases/download/v0.18.7/TheThing-0.18.7-win-x64.exe) |
 
 - 历史版本：[Releases 页面](https://github.com/JessYan0913/thething-releases/releases)
 - 版本清单（应用内更新检查用）：[latest.json](https://github.com/JessYan0913/thething-releases/releases/latest/download/latest.json)
@@ -67,7 +67,6 @@ AI 员工住进你的企业，而不是住进任何人的云：
 ## 🧰 个人 / 开发者使用
 
 - 下载安装包见上方「⬇️ 下载最新版」；桌面应用内置全部能力。
-- CLI 交互：`npm i -g @the-thing/cli && thething --help`（需要 Node.js ≥ 20）。
 - 源码仓库保持私有，不对外公开；本仓库是官方发布仓库，产品介绍见上方落地页链接。
 
 ## 📦 关于本仓库
